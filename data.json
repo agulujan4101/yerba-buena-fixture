@@ -112,20 +112,6 @@
       "photo": "img/1797045941833-canarias500g.webp"
     },
     {
-      "id": "reiverde",
-      "brand": "Reiverde",
-      "name": "Premium",
-      "description": "Molienda uruguaya, estacionada mínimo 24 meses y secada en cinta de barbacuá. Sin gluten.",
-      "intensity": 4,
-      "categories": [
-        "tradicional"
-      ],
-      "tag": "Premium",
-      "weight": "1 kg",
-      "price": "",
-      "photo": "img/reiverde.webp"
-    },
-    {
       "id": "baldo",
       "brand": "Baldo",
       "name": "Yerba mate",
@@ -251,6 +237,20 @@
       "weight": "500 g",
       "price": "",
       "photo": "img/sara.webp"
+    },
+    {
+      "id": "",
+      "brand": "Rei verde premium ",
+      "name": "",
+      "description": "",
+      "intensity": 5,
+      "categories": [
+        "tradicional"
+      ],
+      "tag": "",
+      "weight": "13700",
+      "price": "13700",
+      "photo": "img/1797375757530-IMG_7563.webp"
     }
   ],
   "location": {
