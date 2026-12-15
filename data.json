@@ -210,20 +210,6 @@
       "photo": "img/kurupi-limon.webp"
     },
     {
-      "id": "kurupi-terere",
-      "brand": "Kurupí",
-      "name": "Tereré Mega Menta",
-      "description": "Pensada para el tereré: menta intensa para tomar bien frío.",
-      "intensity": 3,
-      "categories": [
-        "compuesta"
-      ],
-      "tag": "Para tereré",
-      "weight": "500 g",
-      "price": "",
-      "photo": "img/kurupi-terere.webp"
-    },
-    {
       "id": "sara",
       "brand": "Sara",
       "name": "Coco",
@@ -251,6 +237,48 @@
       "weight": "13700",
       "price": "13700",
       "photo": "img/1797375757530-IMG_7563.webp"
+    },
+    {
+      "id": "Canarias ",
+      "brand": "Edicion especial",
+      "name": "",
+      "description": "Yerba para los fans de mates amargos ",
+      "intensity": 5,
+      "categories": [
+        "tradicional"
+      ],
+      "tag": "Padrón uruguay",
+      "weight": "14.000",
+      "price": "",
+      "photo": "img/1797376015710-IMG_7564.webp"
+    },
+    {
+      "id": "Serena ",
+      "brand": "Canarias ",
+      "name": "",
+      "description": "Yerba orgánica compuesta ",
+      "intensity": 4,
+      "categories": [
+        "suave"
+      ],
+      "tag": "",
+      "weight": "$14.000",
+      "price": "$14.000",
+      "photo": "img/1797376094402-IMG_7565.webp"
+    },
+    {
+      "id": "Hierba orgánica ",
+      "brand": "Kurupi ",
+      "name": "Mega menta terere ",
+      "description": "Ideal para el terere",
+      "intensity": 0,
+      "categories": [
+        "compuesta"
+      ],
+      "tag": "",
+      "weight": "7.000",
+      "price": "",
+      "photo": "img/1797376197856-IMG_7566.webp"
     }
   ],
   "location": {
